@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Cranberryjoy</title>
+<desc id="desc">A cranberry gradient ribbon logo and colourful Cranberryjoy wordmark. Shape colour. Find your flow. Linear, radial, conic, contrast and CSS.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#17121d"/><stop offset="1" stop-color="#100e15"/></linearGradient>
+<linearGradient id="berry" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#ab154d"/><stop offset=".45" stop-color="#f04483"/><stop offset="1" stop-color="#ffb6a0"/></linearGradient>
+<linearGradient id="type" x1="0" x2="1"><stop stop-color="#ff7aa2"/><stop offset=".52" stop-color="#ffb1bc"/><stop offset="1" stop-color="#b7b9ff"/></linearGradient>
+<linearGradient id="bar"><stop stop-color="#b51e57"/><stop offset=".35" stop-color="#fa6596"/><stop offset=".68" stop-color="#ffc3a7"/><stop offset="1" stop-color="#9ea5ff"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#9e2655" stop-opacity=".18"/><stop offset="1" stop-color="#9e2655" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+<rect x=".5" y=".5" width="1199" height="419" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+<ellipse cx="260" cy="180" rx="350" ry="230" fill="url(#halo)"/>
+<g fill="none" stroke="#ffffff" stroke-opacity=".045">
+<circle cx="165" cy="190" r="116"/><circle cx="165" cy="190" r="142"/>
+</g>
+<g transform="translate(87 107)">
+<path d="M133 30 C100 0 44 7 23 48 C-1 93 19 145 62 160 C91 171 122 160 141 139 L115 110 C102 125 84 130 68 120 C45 107 43 79 56 62 C70 43 94 44 109 57 Z" fill="url(#berry)"/>
+<path d="M109 57 C124 70 130 91 115 110 L141 139 C169 108 164 56 133 30 Z" fill="#b7b9ff"/>
+<path d="M116 18 C110 -5 128 -22 152 -19 C153 4 141 18 116 18 Z" fill="url(#berry)"/>
+<circle cx="126" cy="124" r="7" fill="#fff0ee"/>
+</g>
+<text x="300" y="115" fill="#aa9eaf" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="4">A LITTLE COLOUR. A LOT OF POSSIBILITY.</text>
+<text x="294" y="208" fill="url(#type)" font-family="Arial,Helvetica,sans-serif" font-size="88" font-weight="900" letter-spacing="-5">Cranberryjoy</text>
+<text x="300" y="250" fill="#d6cbdc" font-family="Arial,Helvetica,sans-serif" font-size="23" letter-spacing="-.4">Shape colour. Find your flow.</text>
+<rect x="300" y="284" width="790" height="6" rx="3" fill="url(#bar)"/>
+<g stroke="#17121d" stroke-width="3">
+<circle cx="300" cy="287" r="8" fill="#b51e57"/><circle cx="565" cy="287" r="8" fill="#fa6596"/><circle cx="830" cy="287" r="8" fill="#ffc3a7"/><circle cx="1090" cy="287" r="8" fill="#9ea5ff"/>
+</g>
+<text x="300" y="337" fill="#a99caf" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="1.8">LINEAR / RADIAL / CONIC</text>
+<text x="1090" y="337" text-anchor="end" fill="#a99caf" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="1.8">CONTRAST CHECKED. CSS READY.</text>
+</svg>
