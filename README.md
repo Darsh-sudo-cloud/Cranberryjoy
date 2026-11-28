@@ -24,6 +24,10 @@ Cranberryjoy is a browser tool for designing CSS gradients. You shape the gradie
 
 I built it because most gradient tools I tried were either cluttered or too basic. This one keeps every option behind a single icon rail, so the preview stays in focus. It's written in plain HTML, CSS, and JavaScript, with no libraries and no build step.
 
+## Access it through
+
+ https://darsh-sudo-cloud.github.io/Cranberryjoy/
+
 ## Features
 
 **Gradient design**
